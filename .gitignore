@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kasbah Printing Press</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f5f5f5;
+}
+header{
+    background:#0b3d91;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+header h1{
+    margin:0;
+    font-size:45px;
+}
+.tagline{
+    font-size:22px;
+}
+section{
+    padding:30px;
+    background:white;
+    margin:15px;
+    border-radius:10px;
+}
+h2{
+    color:#0b3d91;
+}
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:15px;
+}
+.service-box{
+    background:#f0f4ff;
+    padding:15px;
+    border-radius:8px;
+    text-align:center;
+}
+.contact{
+    text-align:center;
+}
+.whatsapp{
+    display:inline-block;
+    background:#25D366;
+    color:white;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:5px;
+    font-size:18px;
+}
+footer{
+    background:#0b3d91;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Kasbah Printing Press</h1>
+<p class="tagline">आपकी सोच, हमारी प्रिंटिंग</p>
+</header>
+
+<section>
+<h2>हमारे बारे में</h2>
+<p>
+Kasbah Printing Press में सभी प्रकार की Printing एवं Designing सेवाएँ उपलब्ध हैं।
+हम उच्च गुणवत्ता, उचित मूल्य और समय पर डिलीवरी के लिए प्रतिबद्ध हैं।
+</p>
+</section>
+
+<section>
+<h2>हमारी सेवाएँ</h2>
+
+<div class="services">
+
+<div class="service-box">Wedding Card Printing</div>
+<div class="service-box">Visiting Card Printing</div>
+<div class="service-box">Flex & Banner Printing</div>
+<div class="service-box">Bill Book Printing</div>
+<div class="service-box">Letterhead Printing</div>
+<div class="service-box">ID Card Printing</div>
+<div class="service-box">T-Shirt Printing</div>
+<div class="service-box">Mug Printing</div>
+<div class="service-box">Photo Frame Printing</div>
+<div class="service-box">Graphic Designing</div>
+
+</div>
+</section>
+
+<section class="contact">
+<h2>संपर्क करें</h2>
+
+<p>
+📍 Near NH2, Gopalpur, Sherghati, Gaya, Bihar - 824211
+</p>
+
+<p>
+📞 +91 8083608786
+</p>
+
+<a class="whatsapp"
+href="https://wa.me/918083608786">
+WhatsApp पर संपर्क करें
+</a>
+
+</section>
+
+<footer>
+© 2026 Kasbah Printing Press | All Rights Reserved
+</footer>
+
+</body>
+</html>
